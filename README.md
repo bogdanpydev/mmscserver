@@ -2,7 +2,7 @@
 
 An MMSC (Multimedia Messaging Service Centre) simulator. It relays MMS between phones the way an operator's network does, so MMS clients can be tested end to end without a real network.
 
-It started as a bachelor's thesis project idea. The original was written in 2008–2009 in Borland C++ Builder 6 (Windows, VCL) and published on [SourceForge](https://sourceforge.net/projects/mmscserver/). This repository is a from-scratch rewrite in Python with asyncio and Tkinter. The original sources are kept in [`legacy/`](legacy/).
+It started as a bachelor's thesis project idea. The original was written in 2008–2009 in Borland C++ Builder 6 (Windows, VCL) and published on [SourceForge](https://sourceforge.net/projects/mmscserver/). This repository is a from-scratch rewrite in Python with asyncio and Tkinter. The original sources are in the git history, at [`d43aee2`](https://github.com/bogdanpydev/mmscserver/tree/d43aee2/legacy).
 
 ## What it does
 
